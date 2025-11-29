@@ -1,1 +1,2 @@
 Initail Commit A
+Commit B change
